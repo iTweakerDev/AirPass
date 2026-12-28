@@ -1,0 +1,9 @@
+Package: com.itweakerdev.airpass
+Name: AirPass
+Version: 1.0
+Architecture: iphoneos-arm
+Description: Custom passcode keypad and card themes. Inspired by cowabunga.
+Maintainer: iTweakerDev
+Author: iTweakerDev
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
