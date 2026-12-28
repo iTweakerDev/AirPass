@@ -1,0 +1,8 @@
+#!/bin/sh
+# Folder for card images, shared by Wallet and the Apple Pay popup
+dir=/var/mobile/PassThemesCards
+[ -d /var/jb ] && dir=/var/jb$dir
+mkdir -p "$dir"
+chown mobile:mobile "$dir"
+chmod 755 "$dir"
+exit 0
