@@ -6,7 +6,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: brew install ldid dpkg make
-       - run: |
+      - run: |
+          git clone --recursive --depth 1 https://github.com/theos/theos.git "$HOME/theos"
+          git clone --depth 1 https://github.com/theos/sdks.git /tmp/sdks
+          cp -r /tmp/sdks/iPhoneOS16.5.sdk "$HOME/theos/sdks/"
+      - run: |
           export THEOS="$HOME/theos" PATH="$(brew --prefix make)/libexec/gnubin:$PATH"
           cd "$(dirname "$(find . -name Tweak.x | head -1)")"
           pwd
